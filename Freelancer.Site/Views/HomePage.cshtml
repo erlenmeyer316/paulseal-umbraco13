@@ -4,7 +4,8 @@
 	Layout = "Main.cshtml";
 }
 
-@await Html.PartialAsync("Header")
-@await Html.PartialAsync("Portfolio")
-@await Html.PartialAsync("About")
+
+@await Html.GetBlockGridHtmlAsync(Model, "headerContent")
+@await Html.GetBlockGridHtmlAsync(Model, "mainContent")
+
 @await Html.PartialAsync("Contact")
